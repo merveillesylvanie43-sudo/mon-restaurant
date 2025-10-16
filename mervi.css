@@ -1,0 +1,245 @@
+.moi{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: bisque;
+}
+ .moi span{
+    color: red;
+}
+.moi h1{
+    font-style:italic ;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 5px red;
+    text-align: center;
+}
+.grid-container{
+    display: grid;
+    display: flex;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto;
+    grid-gap: 10px;
+    margin-left: 100px;
+    padding-bottom: 30px;
+    align-items: center;
+    
+    
+}
+.grid-container img{
+    height: 150px;
+    width: 200px;
+
+    padding: 30px;
+}
+.me{
+    display: block;
+    margin-bottom: 20px;
+    padding: 30px;
+
+}
+.me img{
+    padding: 15px;  
+}
+.my{
+    display: block;
+    margin-bottom: 20px;
+    padding: 30px;
+
+}
+.my img{
+    padding: 15px;
+    
+    
+}
+
+
+.container{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    background-color: blanchedalmond;
+}
+.information{
+    display: block;
+    gap: 10px;
+    background-color: red;
+    margin: 0;
+    padding: 10px;
+    width: 500px;
+    height: 80px;
+    padding: 15px;
+    
+}
+#clara{
+    display: block;
+    padding: 5px;
+    margin-bottom: 2px;
+    margin-top: -2px;
+    align-items: flex-end;
+    height: 50px;
+    
+    
+    background-color: white;
+    
+    height: 60px;
+    width: 1020px;
+    padding: 20px;
+    
+}
+.ecrit{
+    padding-left: 10px;
+    width: 500px;
+}
+.final{
+    display: flex;
+    align-items: end;
+    height: 40px;
+
+}
+.talla{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: grey;
+}
+.loi{
+    color: yellowgreen;
+    padding-top: 40px;
+    align-items: end;
+    padding-left: 200px;  
+}
+.loi h1{
+    background-color: white;
+    height: 80px;
+    width: 1020px;
+    text-align: center;
+    padding-top: 50px;
+    font-style: italic;
+    text-transform: lowercase;
+    box-shadow: red;
+}
+/*  */
+.morelle{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(235, 223, 223);
+    padding: 10px;
+}
+span{
+    color: red;
+}
+aside{
+
+    font-style: italic;
+    font-style: bold;
+    color: white;
+    text-transform: capitalize;
+    text-align: center;
+}
+#cantine{
+    color:green ;
+    background-color: white;
+    text-align: center;
+    height: 125px;
+    width: 1000px;
+   padding-bottom: 15px;
+   font-size: 39px;
+   justify-content: baseline;
+   
+}
+#heure{
+    color: red;
+    height:  100px;
+    padding-bottom: 30px;
+    font-size: 40px;
+}
+.irina{
+    display: flex;
+    
+}
+#suggestion{
+    color: black;
+    margin-left: 150px;
+}
+#suggestion h1{
+    font-size: 35px;
+}
+#suggestion h3{
+    margin-left: 45px;
+    margin-top: -25px;
+    
+}
+.entre h1{
+    margin-left: 145px;
+    font-size: 20px;
+    
+}
+.morelle img{
+    height: 300px;
+    width: 380px;
+    
+}
+.grid{
+    display: flex;
+    gap: 20px;
+}
+
+fieldset{
+    padding: 060px;
+    text-decoration: none;
+    border: none;
+    margin-top: 20px;
+    background-color: beige;
+    
+}
+input{
+    
+}
+.form-bar{
+    display: block;
+    align-items: center;
+    gap: 80px;
+    padding-left: 25%;
+}
+legend{
+    text-align: center;
+    color: red;
+    padding-top: 30px;
+    pa
+   
+    
+}
+footer{
+    background-color: brown;
+    padding: 10px;
+    
+    height: 150px;
+    width: auto;
+    margin: 10px solid;
+    
+    justify-content: center;
+}
+   
+
+.sroll-box{
+    display: flex;
+    width: 100%;
+    gap: 25%;
+   
+    border: 1px solid #ccc; 
+}
+.phone{
+    text-align: center;
+    color: red;
+    font-size: 25px;
+    box-shadow: red solid;
+}
+.sroll-box i{
+    color: yellow;
+    text-align: justify;
+    justify-content: center;
+    text-decoration: none;
+}
+.sroll-box p{
+    text-align: center;
+
+}
+ 
+
+
+ 
